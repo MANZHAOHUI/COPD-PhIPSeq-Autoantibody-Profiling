@@ -1,0 +1,5 @@
+"Feature_set","Balanced_accuracy_mean","Balanced_accuracy_2.5_to_97.5_percentile","Accuracy_mean","Permutation_null_mean","Permutation_p"
+"Age, sex, smoking",0.346,"0.320–0.385",0.546,0.333,0.08
+"Clinical indices (32)",0.375,"0.328–0.442",0.549,0.332,0.02
+"Peptides (positivity filter and selection within training folds)",0.331,"0.321–0.333",0.537,0.333,0.85
+"Peptides + clinical indices",0.338,"0.320–0.359",0.542,0.333,0.09

@@ -1,0 +1,4 @@
+"Statistic","Observed","Permutation_null_median","Null_2.5_percentile","Null_97.5_percentile","Empirical_p"
+"Peptides with Kruskal–Wallis p < 0.05",193,172,102,304,0.3486
+"Peptides with Kruskal–Wallis p < 0.01",25,27,10,66,0.5736
+"Peptides with Kruskal–Wallis p < 0.001",4,3,0,11,0.356

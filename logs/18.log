@@ -1,0 +1,13 @@
+written: results_revision/S10e_model_inputs.csv  ( 4 rows )
+written: results_revision/S11a_depth.csv  ( 5 rows )
+total 353.42 M reads; mean 3.53 M; range 0.77-5.98 M; COPD vs HC Wilcoxon p = 0.76; plate 1 vs plate 2 Wilcoxon p = 0.013
+written: results_revision/S11b_overlap.csv  ( 6 rows )
+written: results_revision/S11c_GO_7_genes.csv  ( 235 rows )
+written: results_revision/S11d_KEGG_7_genes.csv  ( 8 rows )
+GO-BP terms with adjusted p < 0.05: 116 ; supported by one gene: 97 ; by two genes: 19 ( CCT5/CBLB 1, NOA1/WNK1 1, WNK1/CBLB 16, WNK1/CCT5 1 )
+KEGG pathways: 8 ; adjusted p range 0.0542-0.0766 ; genes: 868 7, 65125 1 
+written: results_revision/S12_known_antigens.csv  ( 9 rows )
+   Peptide_ID GeneName COPD_pos_n HC_pos_n   wilcox_p wilcox_fdr   fisher_p
+1:    #104120      ELN          7        0 0.00653557  0.1852115 0.01247965
+   fisher_fdr
+1:   0.411414

@@ -1,0 +1,5 @@
+"Model","Features (n)","LASSO AUC, features selected on the full dataset (mean ± SD of 50 folds)","LASSO AUC, fully nested (mean ± SD of 50 folds)","Pooled out-of-fold AUC, fully nested (95% CI, DeLong)"
+"Covariates only (age, sex, smoking)","3","1.000 ± 0.000","not applicable (no feature selection)","1.000 (1.000–1.000)"
+"M1: 32 clinical indices","32","0.961 ± 0.042","0.958 ± 0.054","0.951 (0.902–1.000)"
+"M2: 11-peptide panel","11","0.942 ± 0.045","0.797 ± 0.114","0.842 (0.764–0.919)"
+"M3: M1 + M2 (43 features)","43","0.993 ± 0.012","0.990 ± 0.017","0.989 (0.967–1.000)"

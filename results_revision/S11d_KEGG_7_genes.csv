@@ -1,0 +1,9 @@
+"ID","Description","GeneRatio","BgRatio","pvalue","p.adjust","Contributing_gene_Entrez_ID","Count"
+"hsa04012","ErbB signaling pathway","1/2","12/820",0.0291,0.0542,868,1
+"hsa04120","Ubiquitin mediated proteolysis","1/2","12/820",0.0291,0.0542,868,1
+"hsa05162","Measles","1/2","12/820",0.0291,0.0542,868,1
+"hsa04910","Insulin signaling pathway","1/2","13/820",0.0315,0.0542,868,1
+"hsa04660","T cell receptor signaling pathway","1/2","14/820",0.0339,0.0542,868,1
+"hsa04625","C-type lectin receptor signaling pathway","1/2","17/820",0.0411,0.0547,868,1
+"hsa04928","Parathyroid hormone synthesis, secretion and action","1/2","20/820",0.0482,0.0551,65125,1
+"hsa04144","Endocytosis","1/2","32/820",0.0766,0.0766,868,1

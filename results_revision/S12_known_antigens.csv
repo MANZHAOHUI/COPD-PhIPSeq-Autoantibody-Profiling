@@ -1,0 +1,10 @@
+"Gene","Protein","Library peptides (n)","Peptides positive in at least one sample (n)","Maximum number of positive samples for any peptide (of 100)","Peptides positive in <= 4 of 100 samples (n)","Peptides in the 5,592-peptide analysis set (n)"
+"ACAN","Aggrecan",102,19,2,102,0
+"BPI","Bactericidal/permeability-increasing protein (BPI)",17,1,1,17,0
+"CRYAB","αB-crystallin",8,1,4,8,0
+"ELN","Elastin",189,16,7,188,1
+"HSPA5","GRP78 (HSPA5)",23,3,1,23,0
+"KRT18","Cytokeratin 18",15,0,0,15,0
+"KRT19","Cytokeratin 19",14,3,2,14,0
+"LTF","Lactoferrin",81,18,4,81,0
+"Total","",449,61,7,448,1

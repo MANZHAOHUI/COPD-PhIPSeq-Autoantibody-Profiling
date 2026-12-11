@@ -1,0 +1,34 @@
+written: results_revision/differential_results_revision.csv  ( 5592 rows )
+written: results_revision/S7a_candidates.csv  ( 92 rows )
+written: results_revision/S7b_stepwise_counts.csv  ( 11 rows )
+ Step                                                                       
+ Peptides in the library                                                    
+ Peptides positive in >= 10% of samples in at least one group (analysis set)
+ Wilcoxon nominal p <= 0.01 (Grade I), all / higher in COPD                 
+ Wilcoxon nominal 0.01 < p <= 0.05 (Grade II), all / higher in COPD         
+ Tiered candidates (Gold + Silver + Bronze)                                 
+ Gold (Wilcoxon FDR < 0.05 and Fisher FDR < 0.05)                           
+ Silver (one FDR < 0.05, the other nominal p < 0.05)                        
+ Bronze (Wilcoxon or Fisher nominal p < 0.01 and odds ratio > 2)            
+ FDR < 0.05 in at least one test (higher / lower in COPD)                   
+ Wilcoxon FDR < 0.05                                                        
+ Fisher FDR < 0.05                                                          
+ n         
+ 646,540   
+ 5592      
+ 180 / 87  
+ 769 / 371 
+ 92        
+ 5         
+ 5         
+ 82        
+ 10 (5 / 5)
+ 9         
+ 6         
+FDR-significant peptides: #476496 QTRT1; #476500 QTRT1; #151683 RGS6; #633436 NP_001357208.1; #645334 STMN4; #151682 RGS6; #619532 NUPR1; #446525 YTHDC1; #291556 CDC73; #490659 STMN4 
+Genes carrying FDR-significant peptides (NP_001357208.1 counted as RGS6): 6 
+Table 1 peptides that are FDR-significant: 10 of 16; panel tiers: Bronze 3, Gold 4, Silver 4 
+
+real	0m2.246s
+user	0m2.195s
+sys	0m0.048s

@@ -1,0 +1,2 @@
+"Model","Features","N_folds","Mean_OvR_AUC","SD_OvR_AUC"
+"LASSO_multinomial",11,0,NA,NA

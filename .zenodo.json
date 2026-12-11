@@ -1,0 +1,19 @@
+{
+    "title": "Analysis code for: Proteome-wide autoantibody profiling by PhIP-Seq in chronic obstructive pulmonary disease",
+    "creators": [
+        {
+            "name": "Man, Zhaohui"
+        }
+    ],
+    "upload_type": "software",
+    "access_right": "open",
+    "license": "mit",
+    "language": "eng",
+    "keywords": [
+        "PhIP-Seq",
+        "autoantibody",
+        "chronic obstructive pulmonary disease",
+        "nested cross-validation",
+        "permutation test"
+    ]
+}

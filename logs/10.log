@@ -1,0 +1,53 @@
+written: results_revision/cohort_summary.csv  ( 23 rows )
+ Item                                                                        
+ Age COPD, mean (SD), range                                                  
+ Age HC, mean (SD), range                                                    
+ Male, COPD / HC                                                             
+ Ever-smokers, COPD / HC                                                     
+ Severity groups (Mild / Moderate / Severe)                                  
+ GOLD grade 1 / 2 / 3 / 4                                                    
+ Sampled during acute exacerbation / stable                                  
+ Smoking index recorded (numeric) among smoking patients                     
+ Smoking patients with smoking index < 400 cigarette-years                   
+ Smoking HC younger than 30 years                                            
+ FEV1 % predicted retrievable                                                
+ Recorded grade equals grade from FEV1 % predicted / differs by one grade    
+ Patients with post-bronchodilator FEV1/FVC >= 0.70 (sample IDs)             
+ Age by severity group, mean (SD)                                            
+ Across severity groups: age Kruskal-Wallis p; sex Fisher p; smoking Fisher p
+ Plate 1: COPD / HC; plate 2: COPD / HC                                      
+ Registration (collection) period, HC                                        
+ Registration (collection) period, COPD                                      
+ COPD samples registered in 2021 / 2022 / 2023                               
+ Missing analyte values (of 3,200)                                           
+ Missing values by analyte                                                   
+ Treatment record mentions systemic / inhaled corticosteroid (keyword search)
+ Pathogen detected                                                           
+ Value                                                                           
+ 69.6 (8.9), 51-86                                                               
+ 30.9 (9.2), 18-48                                                               
+ 40 / 28; chi-square p = 0.018                                                   
+ 38 / 25                                                                         
+ 10 / 13 / 27                                                                    
+ 10 / 13 / 11 / 16                                                               
+ 34 / 16                                                                         
+ 36 of 38                                                                        
+ 7                                                                               
+ 4                                                                               
+ 36 of 50                                                                        
+ 30 / 6                                                                          
+ 15, 25                                                                          
+ Mild 72.3 (10.2); Moderate 73.5 (7.5); Severe 66.7 (8.1)                        
+ 0.045; 0.72; 0.17                                                               
+ 25 / 25; 25 / 25                                                                
+ 2021-06 to 2021-11                                                              
+ 2021-12 to 2023-12                                                              
+ 2 / 4 / 44                                                                      
+ 33 (COPD 19, HC 14)                                                             
+ TBil 2; BUN 2; TG 4; Glucose 2; Creatinine 1; TC 4; MPV 2; PDW 2; PCT 2; PLCR 12
+ 4 / 16                                                                          
+ 27                                                                              
+
+real	0m0.426s
+user	0m0.384s
+sys	0m0.042s

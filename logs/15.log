@@ -1,0 +1,33 @@
+written: results_revision/S9b_clinical_factors.csv  ( 12 rows )
+                                                      Variable  n     R2     F
+ Severity group (Mild, Moderate, Severe; coded 1\342\200\2233) 50 0.0199 0.977
+                                  Post-bronchodilator FEV1/FVC 50 0.0202 0.988
+                                              FEV1 % predicted 36 0.0273 0.956
+                         Acute exacerbation at index admission 50 0.0184 0.899
+                                             Pathogen detected 50 0.0222 1.090
+                   Systemic corticosteroid in treatment record 50 0.0194 0.950
+                    Inhaled corticosteroid in treatment record 50 0.0201 0.985
+                               Smoking index (cigarette-years) 48 0.0218 1.024
+                                              Eosinophil count 50 0.0205 1.006
+                                              Neutrophil count 50 0.0207 1.016
+                                              Lymphocyte count 50 0.0200 0.977
+                                            C-reactive protein 47 0.0216 0.994
+     p BH_adjusted_p
+ 0.650          0.87
+ 0.550          0.87
+ 0.800          0.92
+ 0.990          0.99
+ 0.053          0.64
+ 0.840          0.92
+ 0.580          0.87
+ 0.310          0.87
+ 0.420          0.87
+ 0.360          0.87
+ 0.650          0.87
+ 0.510          0.87
+peptides used for the distance: 4867 
+written: results_revision/S9b_note_gold_grade.csv  ( 1 rows )
+
+real	0m13.489s
+user	0m13.325s
+sys	0m0.159s

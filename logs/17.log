@@ -1,0 +1,61 @@
+cov done (0.9 min): bacc_mean 0.346 bacc_lo 0.32 bacc_hi 0.385 acc_mean 0.546 null_mean 0.333 perm_p 0.08
+clin done (2.5 min): bacc_mean 0.375 bacc_lo 0.328 bacc_hi 0.442 acc_mean 0.549 null_mean 0.332 perm_p 0.02
+pep done (10.0 min): bacc_mean 0.331 bacc_lo 0.321 bacc_hi 0.333 acc_mean 0.537 null_mean 0.333 perm_p 0.851
+comb done (17.1 min): bacc_mean 0.338 bacc_lo 0.32 bacc_hi 0.359 acc_mean 0.542 null_mean 0.333 perm_p 0.09
+There were 50 or more warnings (use warnings() to see the first 50)
+written: results_revision/S10d_nested_severity.csv  ( 4 rows )
+written: results_revision/S10f_confusion.csv  ( 12 rows )
+                                                      Feature_set
+                                                Age, sex, smoking
+                                            Clinical indices (32)
+ Peptides (positivity filter and selection within training folds)
+                                      Peptides + clinical indices
+ Balanced_accuracy_mean Balanced_accuracy_2.5_to_97.5_percentile Accuracy_mean
+                  0.346                              0.320–0.385         0.546
+                  0.375                              0.328–0.442         0.549
+                  0.331                              0.321–0.333         0.537
+                  0.338                              0.320–0.359         0.542
+ Permutation_null_mean Permutation_p
+                 0.333          0.08
+                 0.332          0.02
+                 0.333          0.85
+                 0.333          0.09
+                                                      Feature_set True_class
+                                                Age, sex, smoking       Mild
+                                                Age, sex, smoking   Moderate
+                                                Age, sex, smoking     Severe
+                                            Clinical indices (32)       Mild
+                                            Clinical indices (32)   Moderate
+                                            Clinical indices (32)     Severe
+ Peptides (positivity filter and selection within training folds)       Mild
+ Peptides (positivity filter and selection within training folds)   Moderate
+ Peptides (positivity filter and selection within training folds)     Severe
+                                      Peptides + clinical indices       Mild
+                                      Peptides + clinical indices   Moderate
+                                      Peptides + clinical indices     Severe
+ Predicted Mild (mean n) Predicted Moderate (mean n) Predicted Severe (mean n)
+                    0.00                        0.75                      9.25
+                    0.00                        0.70                     12.30
+                    0.15                        0.25                     26.60
+                    0.75                        1.10                      8.15
+                    0.35                        1.50                     11.15
+                    0.80                        1.00                     25.20
+                    0.00                        0.15                      9.85
+                    0.05                        0.00                     12.95
+                    0.15                        0.00                     26.85
+                    0.00                        0.20                      9.80
+                    0.00                        0.25                     12.75
+                    0.15                        0.00                     26.85
+ n in class Sensitivity (recall)
+         10                0.000
+         13                0.054
+         27                0.985
+         10                0.075
+         13                0.115
+         27                0.933
+         10                0.000
+         13                0.000
+         27                0.994
+         10                0.000
+         13                0.019
+         27                0.994

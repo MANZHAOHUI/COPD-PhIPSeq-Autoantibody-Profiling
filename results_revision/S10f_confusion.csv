@@ -1,0 +1,13 @@
+"Feature_set","True_class","Predicted Mild (mean n)","Predicted Moderate (mean n)","Predicted Severe (mean n)","n in class","Sensitivity (recall)"
+"Age, sex, smoking","Mild",0,0.75,9.25,10,0
+"Age, sex, smoking","Moderate",0,0.7,12.3,13,0.054
+"Age, sex, smoking","Severe",0.15,0.25,26.6,27,0.985
+"Clinical indices (32)","Mild",0.75,1.1,8.15,10,0.075
+"Clinical indices (32)","Moderate",0.35,1.5,11.15,13,0.115
+"Clinical indices (32)","Severe",0.8,1,25.2,27,0.933
+"Peptides (positivity filter and selection within training folds)","Mild",0,0.15,9.85,10,0
+"Peptides (positivity filter and selection within training folds)","Moderate",0.05,0,12.95,13,0
+"Peptides (positivity filter and selection within training folds)","Severe",0.15,0,26.85,27,0.994
+"Peptides + clinical indices","Mild",0,0.2,9.8,10,0
+"Peptides + clinical indices","Moderate",0,0.25,12.75,13,0.019
+"Peptides + clinical indices","Severe",0.15,0,26.85,27,0.994

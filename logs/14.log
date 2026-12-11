@@ -1,0 +1,10 @@
+written: results_revision/S8_age.csv  ( 10 rows )
+adjacent strata: same direction as in the whole cohort for 10 of 10 peptides; Fisher p range 0.05-0.62 ; smallest within-group p for age: HC 0.075 , COPD 0.11 
+All COPD vs all HC                               same direction 10/10, p < 0.05 in 10/10
+Stable COPD vs all HC                            same direction 10/10, p < 0.05 in 10/10
+Exacerbation COPD vs all HC                      same direction 10/10, p < 0.05 in 10/10
+Smokers only: COPD vs HC                         same direction 10/10, p < 0.05 in 10/10
+Plate 1: COPD vs HC                              same direction 10/10, p < 0.05 in 9/10
+Plate 2: COPD vs HC                              same direction 10/10, p < 0.05 in 10/10
+Excluding two patients with FEV1/FVC >= 0.70     same direction 10/10, p < 0.05 in 10/10
+written: results_revision/S9a_sensitivity.csv  ( 10 rows )

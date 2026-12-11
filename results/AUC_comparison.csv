@@ -1,0 +1,5 @@
+"Model","AUC_mean","AUC_sd"
+"Covariates Only",1,0
+"Client 6 Peptides",0.8224,0.0799121967141028
+"Full Panel (Peptides)",0.9692,0.0320929771706127
+"Full Panel+Covariates",1,0

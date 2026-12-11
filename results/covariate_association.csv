@@ -1,0 +1,4 @@
+"Covariate","Test","p_value"
+"Age","ANOVA",0.0376717748101362
+"Sex","Fisher",0.715294041730591
+"Smoking","Fisher",0.174373080426423

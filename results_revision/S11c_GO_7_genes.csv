@@ -1,0 +1,236 @@
+"ID","Description","GeneRatio","BgRatio","pvalue","p.adjust","Contributing_genes","Count"
+"GO:1903038","negative regulation of leukocyte cell-cell adhesion","2/6","141/17035",0.000998,0.0352,"WNK1/CBLB",2
+"GO:0050852","T cell receptor signaling pathway","2/6","143/17035",0.00103,0.0352,"WNK1/CBLB",2
+"GO:0050851","antigen receptor-mediated signaling pathway","2/6","189/17035",0.00178,0.0352,"WNK1/CBLB",2
+"GO:0022408","negative regulation of cell-cell adhesion","2/6","195/17035",0.0019,0.0352,"WNK1/CBLB",2
+"GO:0006403","RNA localization","2/6","198/17035",0.00196,0.0352,"WNK1/CCT5",2
+"GO:0031396","regulation of protein ubiquitination","2/6","198/17035",0.00196,0.0352,"WNK1/CBLB",2
+"GO:1903320","regulation of protein modification by small protein conjugation or removal","2/6","241/17035",0.00288,0.0352,"WNK1/CBLB",2
+"GO:1901873","regulation of post-translational protein modification","2/6","246/17035",0.003,0.0352,"WNK1/CBLB",2
+"GO:0030002","intracellular monoatomic anion homeostasis","1/6","10/17035",0.00352,0.0352,"WNK1",1
+"GO:0030644","intracellular chloride ion homeostasis","1/6","10/17035",0.00352,0.0352,"WNK1",1
+"GO:0034115","negative regulation of heterotypic cell-cell adhesion","1/6","10/17035",0.00352,0.0352,"WNK1",1
+"GO:0070587","regulation of cell-cell adhesion involved in gastrulation","1/6","10/17035",0.00352,0.0352,"WNK1",1
+"GO:1904869","regulation of protein localization to Cajal body","1/6","10/17035",0.00352,0.0352,"CCT5",1
+"GO:1904871","positive regulation of protein localization to Cajal body","1/6","10/17035",0.00352,0.0352,"CCT5",1
+"GO:2000197","regulation of ribonucleoprotein complex localization","1/6","10/17035",0.00352,0.0352,"WNK1",1
+"GO:0002645","positive regulation of tolerance induction","1/6","11/17035",0.00387,0.0352,"CBLB",1
+"GO:0033632","regulation of cell-cell adhesion mediated by integrin","1/6","11/17035",0.00387,0.0352,"WNK1",1
+"GO:0045050","protein insertion into ER membrane by stop-transfer membrane-anchor sequence","1/6","11/17035",0.00387,0.0352,"WNK1",1
+"GO:0070586","cell-cell adhesion involved in gastrulation","1/6","11/17035",0.00387,0.0352,"WNK1",1
+"GO:0071166","ribonucleoprotein complex localization","1/6","11/17035",0.00387,0.0352,"WNK1",1
+"GO:0007162","negative regulation of cell adhesion","2/6","292/17035",0.0042,0.0352,"WNK1/CBLB",2
+"GO:0030157","pancreatic juice secretion","1/6","12/17035",0.00422,0.0352,"WNK1",1
+"GO:0033629","negative regulation of cell adhesion mediated by integrin","1/6","12/17035",0.00422,0.0352,"WNK1",1
+"GO:0061668","mitochondrial ribosome assembly","1/6","12/17035",0.00422,0.0352,"NOA1",1
+"GO:1903405","protein localization to nuclear body","1/6","12/17035",0.00422,0.0352,"CCT5",1
+"GO:1904867","protein localization to Cajal body","1/6","12/17035",0.00422,0.0352,"CCT5",1
+"GO:1904872","regulation of telomerase RNA localization to Cajal body","1/6","12/17035",0.00422,0.0352,"CCT5",1
+"GO:2000562","negative regulation of CD4-positive, alpha-beta T cell proliferation","1/6","12/17035",0.00422,0.0352,"CBLB",1
+"GO:0002429","immune response-activating cell surface receptor signaling pathway","2/6","304/17035",0.00454,0.0352,"WNK1/CBLB",2
+"GO:0002664","regulation of T cell tolerance induction","1/6","13/17035",0.00457,0.0352,"CBLB",1
+"GO:1903490","positive regulation of mitotic cytokinesis","1/6","13/17035",0.00457,0.0352,"WNK1",1
+"GO:0003084","positive regulation of systemic arterial blood pressure","1/6","14/17035",0.00492,0.0352,"WNK1",1
+"GO:0010820","positive regulation of T cell chemotaxis","1/6","14/17035",0.00492,0.0352,"WNK1",1
+"GO:1990173","protein localization to nucleoplasm","1/6","14/17035",0.00492,0.0352,"CCT5",1
+"GO:0034504","protein localization to nucleus","2/6","319/17035",0.00499,0.0352,"CCT5/CBLB",2
+"GO:0002517","T cell tolerance induction","1/6","15/17035",0.00527,0.0352,"CBLB",1
+"GO:0010766","negative regulation of sodium ion transport","1/6","15/17035",0.00527,0.0352,"WNK1",1
+"GO:0010819","regulation of T cell chemotaxis","1/6","15/17035",0.00527,0.0352,"WNK1",1
+"GO:0046831","regulation of RNA export from nucleus","1/6","15/17035",0.00527,0.0352,"WNK1",1
+"GO:0060457","negative regulation of digestive system process","1/6","15/17035",0.00527,0.0352,"WNK1",1
+"GO:0006913","nucleocytoplasmic transport","2/6","334/17035",0.00546,0.0352,"WNK1/CBLB",2
+"GO:0051169","nuclear transport","2/6","334/17035",0.00546,0.0352,"WNK1/CBLB",2
+"GO:0002768","immune response-regulating cell surface receptor signaling pathway","2/6","336/17035",0.00552,0.0352,"WNK1/CBLB",2
+"GO:0046642","negative regulation of alpha-beta T cell proliferation","1/6","16/17035",0.00562,0.0352,"CBLB",1
+"GO:1902412","regulation of mitotic cytokinesis","1/6","16/17035",0.00562,0.0352,"WNK1",1
+"GO:0032239","regulation of nucleobase-containing compound transport","1/6","18/17035",0.00632,0.0352,"WNK1",1
+"GO:0033631","cell-cell adhesion mediated by integrin","1/6","18/17035",0.00632,0.0352,"WNK1",1
+"GO:0002643","regulation of tolerance induction","1/6","19/17035",0.00667,0.0352,"CBLB",1
+"GO:0006607","NLS-bearing protein import into nucleus","1/6","19/17035",0.00667,0.0352,"CBLB",1
+"GO:0034260","negative regulation of GTPase activity","1/6","19/17035",0.00667,0.0352,"WNK1",1
+"GO:0055064","chloride ion homeostasis","1/6","19/17035",0.00667,0.0352,"WNK1",1
+"GO:0090670","RNA localization to Cajal body","1/6","19/17035",0.00667,0.0352,"CCT5",1
+"GO:0090671","telomerase RNA localization to Cajal body","1/6","19/17035",0.00667,0.0352,"CCT5",1
+"GO:0090672","telomerase RNA localization","1/6","19/17035",0.00667,0.0352,"CCT5",1
+"GO:0090685","RNA localization to nucleus","1/6","19/17035",0.00667,0.0352,"CCT5",1
+"GO:0140131","positive regulation of lymphocyte chemotaxis","1/6","19/17035",0.00667,0.0352,"WNK1",1
+"GO:1903037","regulation of leukocyte cell-cell adhesion","2/6","378/17035",0.00694,0.0359,"WNK1/CBLB",2
+"GO:0055081","monoatomic anion homeostasis","1/6","21/17035",0.00737,0.0368,"WNK1",1
+"GO:0071474","cellular hyperosmotic response","1/6","21/17035",0.00737,0.0368,"WNK1",1
+"GO:0006353","DNA-templated transcription termination","1/6","22/17035",0.00772,0.0368,"WNK1",1
+"GO:0035739","CD4-positive, alpha-beta T cell proliferation","1/6","22/17035",0.00772,0.0368,"CBLB",1
+"GO:2000561","regulation of CD4-positive, alpha-beta T cell proliferation","1/6","22/17035",0.00772,0.0368,"CBLB",1
+"GO:0010640","regulation of platelet-derived growth factor receptor signaling pathway","1/6","23/17035",0.00807,0.0372,"CBLB",1
+"GO:0034114","regulation of heterotypic cell-cell adhesion","1/6","23/17035",0.00807,0.0372,"WNK1",1
+"GO:0007159","leukocyte cell-cell adhesion","2/6","416/17035",0.00836,0.0372,"WNK1/CBLB",2
+"GO:1901623","regulation of lymphocyte chemotaxis","1/6","24/17035",0.00842,0.0372,"WNK1",1
+"GO:0140694","non-membrane-bounded organelle assembly","2/6","418/17035",0.00844,0.0372,"NOA1/WNK1",2
+"GO:0032212","positive regulation of telomere maintenance via telomerase","1/6","26/17035",0.00912,0.0385,"CCT5",1
+"GO:0050860","negative regulation of T cell receptor signaling pathway","1/6","26/17035",0.00912,0.0385,"CBLB",1
+"GO:0099149","regulation of postsynaptic neurotransmitter receptor internalization","1/6","26/17035",0.00912,0.0385,"CBLB",1
+"GO:0010818","T cell chemotaxis","1/6","27/17035",0.00947,0.0394,"WNK1",1
+"GO:0006972","hyperosmotic response","1/6","28/17035",0.00982,0.0397,"WNK1",1
+"GO:0042059","negative regulation of epidermal growth factor receptor signaling pathway","1/6","28/17035",0.00982,0.0397,"CBLB",1
+"GO:1904358","positive regulation of telomere maintenance via telomere lengthening","1/6","29/17035",0.0102,0.0406,"CCT5",1
+"GO:0002507","tolerance induction","1/6","30/17035",0.0105,0.0408,"CBLB",1
+"GO:1903077","negative regulation of protein localization to plasma membrane","1/6","30/17035",0.0105,0.0408,"WNK1",1
+"GO:0045048","protein insertion into ER membrane","1/6","31/17035",0.0109,0.0409,"WNK1",1
+"GO:1904376","negative regulation of protein localization to cell periphery","1/6","32/17035",0.0112,0.0409,"WNK1",1
+"GO:0002757","immune response-activating signaling pathway","2/6","488/17035",0.0114,0.0409,"WNK1/CBLB",2
+"GO:0045777","positive regulation of blood pressure","1/6","33/17035",0.0116,0.0409,"WNK1",1
+"GO:1901185","negative regulation of ERBB signaling pathway","1/6","33/17035",0.0116,0.0409,"CBLB",1
+"GO:0022407","regulation of cell-cell adhesion","2/6","496/17035",0.0117,0.0409,"WNK1/CBLB",2
+"GO:0050858","negative regulation of antigen receptor-mediated signaling pathway","1/6","34/17035",0.0119,0.0409,"CBLB",1
+"GO:0055075","potassium ion homeostasis","1/6","34/17035",0.0119,0.0409,"WNK1",1
+"GO:0098884","postsynaptic neurotransmitter receptor internalization","1/6","34/17035",0.0119,0.0409,"CBLB",1
+"GO:0140239","postsynaptic endocytosis","1/6","34/17035",0.0119,0.0409,"CBLB",1
+"GO:0006884","cell volume homeostasis","1/6","35/17035",0.0123,0.0411,"WNK1",1
+"GO:2000406","positive regulation of T cell migration","1/6","35/17035",0.0123,0.0411,"WNK1",1
+"GO:2000515","negative regulation of CD4-positive, alpha-beta T cell activation","1/6","36/17035",0.0126,0.0418,"CBLB",1
+"GO:0043243","positive regulation of protein-containing complex disassembly","1/6","37/17035",0.013,0.042,"WNK1",1
+"GO:0071539","protein localization to centrosome","1/6","37/17035",0.013,0.042,"GOLGB1",1
+"GO:0007339","binding of sperm to zona pellucida","1/6","38/17035",0.0133,0.0422,"CCT5",1
+"GO:1905508","protein localization to microtubule organizing center","1/6","38/17035",0.0133,0.0422,"GOLGB1",1
+"GO:1905476","negative regulation of protein localization to membrane","1/6","39/17035",0.0137,0.0429,"WNK1",1
+"GO:0099590","neurotransmitter receptor internalization","1/6","40/17035",0.014,0.0435,"CBLB",1
+"GO:0051084","'de novo' post-translational protein folding","1/6","42/17035",0.0147,0.0447,"CCT5",1
+"GO:2000403","positive regulation of lymphocyte migration","1/6","42/17035",0.0147,0.0447,"WNK1",1
+"GO:0044058","regulation of digestive system process","1/6","43/17035",0.0151,0.0449,"WNK1",1
+"GO:0046640","regulation of alpha-beta T cell proliferation","1/6","43/17035",0.0151,0.0449,"CBLB",1
+"GO:0048247","lymphocyte chemotaxis","1/6","45/17035",0.0157,0.0465,"WNK1",1
+"GO:0046633","alpha-beta T cell proliferation","1/6","46/17035",0.0161,0.0465,"CBLB",1
+"GO:0006458","'de novo' protein folding","1/6","47/17035",0.0164,0.0465,"CCT5",1
+"GO:0032941","secretion by tissue","1/6","47/17035",0.0164,0.0465,"WNK1",1
+"GO:0051205","protein insertion into membrane","1/6","47/17035",0.0164,0.0465,"WNK1",1
+"GO:0032210","regulation of telomere maintenance via telomerase","1/6","48/17035",0.0168,0.0465,"CCT5",1
+"GO:0033628","regulation of cell adhesion mediated by integrin","1/6","49/17035",0.0171,0.0465,"WNK1",1
+"GO:0046636","negative regulation of alpha-beta T cell activation","1/6","49/17035",0.0171,0.0465,"CBLB",1
+"GO:0050856","regulation of T cell receptor signaling pathway","1/6","49/17035",0.0171,0.0465,"CBLB",1
+"GO:0032467","positive regulation of cytokinesis","1/6","50/17035",0.0175,0.0465,"WNK1",1
+"GO:1902305","regulation of sodium ion transmembrane transport","1/6","50/17035",0.0175,0.0465,"WNK1",1
+"GO:2000404","regulation of T cell migration","1/6","50/17035",0.0175,0.0465,"WNK1",1
+"GO:0035036","sperm-egg recognition","1/6","51/17035",0.0178,0.047,"CCT5",1
+"GO:2000573","positive regulation of DNA biosynthetic process","1/6","53/17035",0.0185,0.0484,"CCT5",1
+"GO:0042255","ribosome assembly","1/6","54/17035",0.0189,0.0488,"NOA1",1
+"GO:0048008","platelet-derived growth factor receptor signaling pathway","1/6","56/17035",0.0196,0.0498,"CBLB",1
+"GO:1904356","regulation of telomere maintenance via telomere lengthening","1/6","56/17035",0.0196,0.0498,"CCT5",1
+"GO:0071470","cellular response to osmotic stress","1/6","57/17035",0.0199,0.0502,"WNK1",1
+"GO:0072698","protein localization to microtubule cytoskeleton","1/6","58/17035",0.0203,0.0506,"GOLGB1",1
+"GO:0007004","telomere maintenance via telomerase","1/6","61/17035",0.0213,0.0528,"CCT5",1
+"GO:0034113","heterotypic cell-cell adhesion","1/6","62/17035",0.0216,0.0532,"WNK1",1
+"GO:0006278","RNA-templated DNA biosynthetic process","1/6","63/17035",0.022,0.0536,"CCT5",1
+"GO:0042058","regulation of epidermal growth factor receptor signaling pathway","1/6","64/17035",0.0223,0.054,"CBLB",1
+"GO:0044380","protein localization to cytoskeleton","1/6","66/17035",0.023,0.0552,"GOLGB1",1
+"GO:0050854","regulation of antigen receptor-mediated signaling pathway","1/6","67/17035",0.0234,0.0556,"CBLB",1
+"GO:2000401","regulation of lymphocyte migration","1/6","69/17035",0.0241,0.0568,"WNK1",1
+"GO:0006406","mRNA export from nucleus","1/6","71/17035",0.0248,0.0571,"WNK1",1
+"GO:1901184","regulation of ERBB signaling pathway","1/6","71/17035",0.0248,0.0571,"CBLB",1
+"GO:0002090","regulation of receptor internalization","1/6","73/17035",0.0254,0.0571,"CBLB",1
+"GO:0009988","cell-cell recognition","1/6","73/17035",0.0254,0.0571,"CCT5",1
+"GO:0010833","telomere maintenance via telomere lengthening","1/6","73/17035",0.0254,0.0571,"CCT5",1
+"GO:0042130","negative regulation of T cell proliferation","1/6","73/17035",0.0254,0.0571,"CBLB",1
+"GO:0032206","positive regulation of telomere maintenance","1/6","74/17035",0.0258,0.0571,"CCT5",1
+"GO:0061077","chaperone-mediated protein folding","1/6","74/17035",0.0258,0.0571,"CCT5",1
+"GO:0018107","peptidyl-threonine phosphorylation","1/6","75/17035",0.0261,0.0571,"WNK1",1
+"GO:0072678","T cell migration","1/6","75/17035",0.0261,0.0571,"WNK1",1
+"GO:0031397","negative regulation of protein ubiquitination","1/6","77/17035",0.0268,0.0582,"WNK1",1
+"GO:0002028","regulation of sodium ion transport","1/6","78/17035",0.0272,0.0585,"WNK1",1
+"GO:2000514","regulation of CD4-positive, alpha-beta T cell activation","1/6","83/17035",0.0289,0.0617,"CBLB",1
+"GO:0006970","response to osmotic stress","1/6","85/17035",0.0296,0.0623,"WNK1",1
+"GO:0018210","peptidyl-threonine modification","1/6","85/17035",0.0296,0.0623,"WNK1",1
+"GO:0050672","negative regulation of lymphocyte proliferation","1/6","88/17035",0.0306,0.0626,"CBLB",1
+"GO:0033627","cell adhesion mediated by integrin","1/6","89/17035",0.0309,0.0626,"WNK1",1
+"GO:1903321","negative regulation of protein modification by small protein conjugation or removal","1/6","89/17035",0.0309,0.0626,"WNK1",1
+"GO:0032945","negative regulation of mononuclear cell proliferation","1/6","90/17035",0.0313,0.0626,"CBLB",1
+"GO:0070098","chemokine-mediated signaling pathway","1/6","90/17035",0.0313,0.0626,"WNK1",1
+"GO:0006405","RNA export from nucleus","1/6","91/17035",0.0316,0.0626,"WNK1",1
+"GO:0032465","regulation of cytokinesis","1/6","92/17035",0.032,0.0626,"WNK1",1
+"GO:0000281","mitotic cytokinesis","1/6","93/17035",0.0323,0.0626,"WNK1",1
+"GO:0007589","body fluid secretion","1/6","93/17035",0.0323,0.0626,"WNK1",1
+"GO:1901874","negative regulation of post-translational protein modification","1/6","93/17035",0.0323,0.0626,"WNK1",1
+"GO:0010507","negative regulation of autophagy","1/6","94/17035",0.0327,0.0626,"WNK1",1
+"GO:0071677","positive regulation of mononuclear cell migration","1/6","94/17035",0.0327,0.0626,"WNK1",1
+"GO:1900182","positive regulation of protein localization to nucleus","1/6","94/17035",0.0327,0.0626,"CCT5",1
+"GO:2000278","regulation of DNA biosynthetic process","1/6","94/17035",0.0327,0.0626,"CCT5",1
+"GO:0002690","positive regulation of leukocyte chemotaxis","1/6","95/17035",0.033,0.0628,"WNK1",1
+"GO:0003073","regulation of systemic arterial blood pressure","1/6","97/17035",0.0337,0.063,"WNK1",1
+"GO:0070664","negative regulation of leukocyte proliferation","1/6","97/17035",0.0337,0.063,"CBLB",1
+"GO:0051781","positive regulation of cell division","1/6","98/17035",0.034,0.063,"WNK1",1
+"GO:0007029","endoplasmic reticulum organization","1/6","99/17035",0.0344,0.063,"WNK1",1
+"GO:1990868","response to chemokine","1/6","99/17035",0.0344,0.063,"WNK1",1
+"GO:1990869","cellular response to chemokine","1/6","99/17035",0.0344,0.063,"WNK1",1
+"GO:0090263","positive regulation of canonical Wnt signaling pathway","1/6","107/17035",0.0371,0.0676,"WNK1",1
+"GO:0072676","lymphocyte migration","1/6","108/17035",0.0374,0.0678,"WNK1",1
+"GO:0031398","positive regulation of protein ubiquitination","1/6","109/17035",0.0378,0.0678,"CBLB",1
+"GO:0007173","epidermal growth factor receptor signaling pathway","1/6","110/17035",0.0381,0.0678,"CBLB",1
+"GO:0043271","negative regulation of monoatomic ion transport","1/6","110/17035",0.0381,0.0678,"WNK1",1
+"GO:0032204","regulation of telomere maintenance","1/6","111/17035",0.0385,0.068,"CCT5",1
+"GO:0022600","digestive system process","1/6","112/17035",0.0388,0.0682,"WNK1",1
+"GO:2001252","positive regulation of chromosome organization","1/6","115/17035",0.0398,0.0693,"CCT5",1
+"GO:0046822","regulation of nucleocytoplasmic transport","1/6","116/17035",0.0402,0.0693,"WNK1",1
+"GO:1903076","regulation of protein localization to plasma membrane","1/6","116/17035",0.0402,0.0693,"WNK1",1
+"GO:0099072","regulation of postsynaptic membrane neurotransmitter receptor levels","1/6","117/17035",0.0405,0.0695,"CBLB",1
+"GO:0031330","negative regulation of cellular catabolic process","1/6","119/17035",0.0412,0.0702,"WNK1",1
+"GO:0048259","regulation of receptor-mediated endocytosis","1/6","120/17035",0.0415,0.0704,"CBLB",1
+"GO:0046634","regulation of alpha-beta T cell activation","1/6","121/17035",0.0419,0.0706,"CBLB",1
+"GO:0061640","cytoskeleton-dependent cytokinesis","1/6","122/17035",0.0422,0.0708,"WNK1",1
+"GO:0002688","regulation of leukocyte chemotaxis","1/6","123/17035",0.0426,0.0709,"WNK1",1
+"GO:0035710","CD4-positive, alpha-beta T cell activation","1/6","128/17035",0.0443,0.0729,"CBLB",1
+"GO:0043244","regulation of protein-containing complex disassembly","1/6","128/17035",0.0443,0.0729,"WNK1",1
+"GO:0051028","mRNA transport","1/6","129/17035",0.0446,0.0731,"WNK1",1
+"GO:0050868","negative regulation of T cell activation","1/6","130/17035",0.0449,0.0732,"CBLB",1
+"GO:0038127","ERBB signaling pathway","1/6","132/17035",0.0456,0.0735,"CBLB",1
+"GO:1903322","positive regulation of protein modification by small protein conjugation or removal","1/6","132/17035",0.0456,0.0735,"CBLB",1
+"GO:1901875","positive regulation of post-translational protein modification","1/6","133/17035",0.0459,0.0737,"CBLB",1
+"GO:0031623","receptor internalization","1/6","139/17035",0.048,0.0765,"CBLB",1
+"GO:0071675","regulation of mononuclear cell migration","1/6","142/17035",0.049,0.0774,"WNK1",1
+"GO:0007586","digestion","1/6","143/17035",0.0493,0.0774,"WNK1",1
+"GO:0030177","positive regulation of Wnt signaling pathway","1/6","143/17035",0.0493,0.0774,"WNK1",1
+"GO:0050921","positive regulation of chemotaxis","1/6","144/17035",0.0497,0.0775,"WNK1",1
+"GO:1900180","regulation of protein localization to nucleus","1/6","146/17035",0.0503,0.0782,"CCT5",1
+"GO:0002687","positive regulation of leukocyte migration","1/6","152/17035",0.0524,0.0805,"WNK1",1
+"GO:1904375","regulation of protein localization to cell periphery","1/6","152/17035",0.0524,0.0805,"WNK1",1
+"GO:0007030","Golgi organization","1/6","155/17035",0.0534,0.0812,"GOLGB1",1
+"GO:0018105","peptidyl-serine phosphorylation","1/6","155/17035",0.0534,0.0812,"WNK1",1
+"GO:0008037","cell recognition","1/6","156/17035",0.0537,0.0813,"CCT5",1
+"GO:0050657","nucleic acid transport","1/6","158/17035",0.0544,0.0814,"WNK1",1
+"GO:0050658","RNA transport","1/6","158/17035",0.0544,0.0814,"WNK1",1
+"GO:0000723","telomere maintenance","1/6","160/17035",0.0551,0.082,"CCT5",1
+"GO:0051236","establishment of RNA localization","1/6","161/17035",0.0554,0.082,"WNK1",1
+"GO:0045766","positive regulation of angiogenesis","1/6","163/17035",0.0561,0.082,"WNK1",1
+"GO:0051250","negative regulation of lymphocyte activation","1/6","164/17035",0.0564,0.082,"CBLB",1
+"GO:0006606","protein import into nucleus","1/6","165/17035",0.0567,0.082,"CBLB",1
+"GO:0051048","negative regulation of secretion","1/6","165/17035",0.0567,0.082,"WNK1",1
+"GO:1904018","positive regulation of vasculature development","1/6","166/17035",0.0571,0.082,"WNK1",1
+"GO:0018209","peptidyl-serine modification","1/6","167/17035",0.0574,0.082,"WNK1",1
+"GO:0032200","telomere organization","1/6","168/17035",0.0577,0.082,"CCT5",1
+"GO:0051168","nuclear export","1/6","168/17035",0.0577,0.082,"WNK1",1
+"GO:0007338","single fertilization","1/6","169/17035",0.0581,0.082,"CCT5",1
+"GO:0071897","DNA biosynthetic process","1/6","169/17035",0.0581,0.082,"CCT5",1
+"GO:0051170","import into nucleus","1/6","170/17035",0.0584,0.0821,"CBLB",1
+"GO:0008361","regulation of cell size","1/6","179/17035",0.0614,0.0855,"WNK1",1
+"GO:0042129","regulation of T cell proliferation","1/6","179/17035",0.0614,0.0855,"CBLB",1
+"GO:0035725","sodium ion transmembrane transport","1/6","184/17035",0.0631,0.0874,"WNK1",1
+"GO:0051302","regulation of cell division","1/6","186/17035",0.0638,0.0879,"WNK1",1
+"GO:0008217","regulation of blood pressure","1/6","187/17035",0.0641,0.0879,"WNK1",1
+"GO:0000910","cytokinesis","1/6","188/17035",0.0644,0.088,"WNK1",1
+"GO:0002695","negative regulation of leukocyte activation","1/6","189/17035",0.0648,0.088,"CBLB",1
+"GO:0043087","regulation of GTPase activity","1/6","190/17035",0.0651,0.0881,"WNK1",1
+"GO:0046631","alpha-beta T cell activation","1/6","192/17035",0.0658,0.0886,"CBLB",1
+"GO:1905475","regulation of protein localization to membrane","1/6","193/17035",0.0661,0.0886,"WNK1",1
+"GO:0007369","gastrulation","1/6","194/17035",0.0664,0.0887,"WNK1",1
+"GO:0002520","immune system development","1/6","202/17035",0.0691,0.0918,"CBLB",1
+"GO:0050920","regulation of chemotaxis","1/6","207/17035",0.0707,0.0936,"WNK1",1
+"GO:0009566","fertilization","1/6","210/17035",0.0717,0.0937,"CCT5",1
+"GO:0045732","positive regulation of protein catabolic process","1/6","211/17035",0.0721,0.0937,"CBLB",1
+"GO:0050866","negative regulation of cell activation","1/6","211/17035",0.0721,0.0937,"CBLB",1
+"GO:1903828","negative regulation of protein localization","1/6","211/17035",0.0721,0.0937,"WNK1",1
+"GO:0042098","T cell proliferation","1/6","212/17035",0.0724,0.0937,"CBLB",1
+"GO:0031503","protein-containing complex localization","1/6","213/17035",0.0727,0.0937,"CBLB",1
+"GO:0006457","protein folding","1/6","219/17035",0.0747,0.0958,"CCT5",1
+"GO:0071674","mononuclear cell migration","1/6","224/17035",0.0764,0.0975,"WNK1",1
+"GO:0050821","protein stabilization","1/6","228/17035",0.0777,0.0988,"CCT5",1
+"GO:0002685","regulation of leukocyte migration","1/6","230/17035",0.0783,0.0992,"WNK1",1
+"GO:0015931","nucleobase-containing compound transport","1/6","233/17035",0.0793,0.1,"WNK1",1
+"GO:0030595","leukocyte chemotaxis","1/6","234/17035",0.0797,0.1,"WNK1",1

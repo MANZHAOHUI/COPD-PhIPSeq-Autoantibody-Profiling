@@ -1,0 +1,8 @@
+"Peptide_ID","Gene","HC (n = 50), positive n","Mild (n = 10), positive n","Moderate (n = 13), positive n","Severe (n = 27), positive n","HC vs all COPD, Wilcoxon p","HC vs all COPD, BH-adjusted p over 5,592 peptides","Within COPD (Mild/Moderate/Severe), Kruskal–Wallis p","Within COPD, Jonckheere–Terpstra p (two-sided)","Rank of Kruskal–Wallis p among 5,327 peptides tested within COPD","No positive sample among the 27 Severe patients (log2(EF) = 0 in all)"
+"#242479","CCDC142",0,4,1,0,0.023,0.19,0.0013,6e-04,5,"yes"
+"#374169","NOA1",0,4,0,1,0.023,0.19,0.0024,0.017,12,"no"
+"#496428","WNK1",2,4,1,1,0.15,0.39,0.007,0.0083,23,"no"
+"#149032","CCT5",0,4,1,1,0.012,0.19,0.0061,0.0083,21,"no"
+"#224392","GOLGB1",6,5,0,1,0.98,0.99,0.00035,0.005,2,"no"
+"#249866","TSGA10IP",8,5,2,0,0.78,0.85,0.00086,6e-04,4,"yes"
+"#204671","CBLB",7,4,1,1,0.75,0.84,0.0087,0.012,24,"no"
