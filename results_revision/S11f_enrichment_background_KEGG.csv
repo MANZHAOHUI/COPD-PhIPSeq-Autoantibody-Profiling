@@ -1,0 +1,12 @@
+ID,Description,Genes_in_input,Genome-wide background: background ratio,Genome-wide background: fold enrichment,Genome-wide background: adjusted p,Library genes as background: background ratio,Library genes as background: fold enrichment,Library genes as background: adjusted p,Peptide-number-matched random gene sets: expected genes,Peptide-number-matched random gene sets: observed/expected,Peptide-number-matched random gene sets: empirical p,Peptide-number-matched random gene sets: adjusted p
+"hsa04820","Cytoskeleton in muscle cells",69,"233/9498",2.39,3.84e-10,"232/8453",2.14,6.54e-08,63.8,1.08,0.205,1
+"hsa04814","Motor proteins",46,"195/9498",1.91,0.00155,"194/8453",1.7,0.025,47.6,0.97,0.656,1
+"hsa04517","IgSF CAM signaling",60,"300/9498",1.62,0.0107,"297/8453",1.45,0.0867,69,0.87,0.931,1
+"hsa00310","Lysine degradation",19,"64/9498",2.4,0.014,"63/8453",2.17,0.0558,16,1.19,0.214,1
+"hsa03430","Mismatch repair",10,"23/9498",3.51,0.014,"23/8453",3.13,0.0558,5.2,1.93,0.012,1
+"hsa04974","Protein digestion and absorption",26,"103/9498",2.04,0.014,"103/8453",1.81,0.0867,22.4,1.16,0.208,1
+"hsa04519","Cadherin signaling",74,"404/9498",1.48,0.014,"403/8453",1.32,0.213,76.6,0.97,0.665,1
+"hsa03083","Polycomb repressive complex",21,"80/9498",2.12,0.0214,"79/8453",1.91,0.103,15.9,1.32,0.0848,1
+"hsa05165","Human papillomavirus infection",62,"333/9498",1.5,0.0214,"330/8453",1.35,0.213,67.7,0.92,0.83,1
+"hsa04330","Notch signaling pathway",17,"63/9498",2.18,0.0444,"63/8453",1.94,0.195,13.3,1.27,0.143,1
+"hsa04928","Parathyroid hormone synthesis, secretion and action",26,"115/9498",1.83,0.0469,"115/8453",1.63,0.213,25.2,1.03,0.467,1

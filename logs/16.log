@@ -1,4 +1,60 @@
+mean severity score m = 1.17; quadratic coefficients of the original output reproduced: peptides on all 100 participants, clinical indices on the 50 patients
 written: results_revision/S10a_quadratic.csv  ( 11 rows )
+               Feature                Participants_in_model
+ 1:  CCDC142 (#242479) HC, Mild, Moderate, Severe (n = 100)
+ 2:     NOA1 (#374169) HC, Mild, Moderate, Severe (n = 100)
+ 3:     WNK1 (#496428) HC, Mild, Moderate, Severe (n = 100)
+ 4:     CCT5 (#149032) HC, Mild, Moderate, Severe (n = 100)
+ 5:   GOLGB1 (#224392) HC, Mild, Moderate, Severe (n = 100)
+ 6: TSGA10IP (#249866) HC, Mild, Moderate, Severe (n = 100)
+ 7:     CBLB (#204671) HC, Mild, Moderate, Severe (n = 100)
+ 8:                HCT      Mild, Moderate, Severe (n = 50)
+ 9:               TBil      Mild, Moderate, Severe (n = 50)
+10:                 TG      Mild, Moderate, Severe (n = 50)
+11:                 TC      Mild, Moderate, Severe (n = 50)
+    Vertex_location_on_severity_scale Permutation_p_quadratic
+ 1:                              1.44                 < 0.001
+ 2:                              1.49                   0.005
+ 3:                              1.42                   0.024
+ 4:                              1.50                   0.003
+ 5:                              1.29                   0.249
+ 6:                              1.27                   0.009
+ 7:                              1.12                   0.099
+ 8:                              1.84                   0.205
+ 9:                              2.07                   0.049
+10:                              3.45                   0.001
+11:                              1.87                   0.052
+    Permutation_p_quadratic_Bonferroni
+ 1:                            < 0.011
+ 2:                              0.055
+ 3:                              0.264
+ 4:                              0.033
+ 5:                                  1
+ 6:                              0.099
+ 7:                                  1
+ 8:                                  1
+ 9:                              0.539
+10:                              0.011
+11:                              0.572
+written: results_revision/S10g_clinical_sensitivity.csv  ( 8 rows )
+ Clinical_index                         Patients  n Mean_Mild Mean_Moderate
+            HCT                     All patients 50     41.39         39.08
+            HCT Excluding participants 61 and 62 48     41.39         39.07
+           TBil                     All patients 50      9.82         19.18
+           TBil Excluding participants 61 and 62 48      9.82         14.03
+             TG                     All patients 50      1.36          1.02
+             TG Excluding participants 61 and 62 48      1.36          1.02
+             TC                     All patients 50      4.30          3.76
+             TC Excluding participants 61 and 62 48      4.30          3.61
+ Mean_Severe Quadratic_coefficient_b2  p_b2   JT_p Kruskal_Wallis_p
+       43.54                   3.3800 0.180 0.0860            0.053
+       43.54                   3.3900 0.048 0.0650            0.029
+       11.99                  -8.2700 0.027 0.6800            0.130
+       11.98                  -3.1300 0.150 0.8200            0.320
+        0.86                   0.0859 0.480 0.0020            0.011
+        0.86                   0.0892 0.490 0.0022            0.012
+        4.69                   0.7380 0.051 0.1100            0.035
+        4.69                   0.8850 0.030 0.0850            0.012
 written: results_revision/S10c_selection_aware.csv  ( 3 rows )
 peptides tested within COPD: 5327 
                               Statistic Observed Permutation_null_median

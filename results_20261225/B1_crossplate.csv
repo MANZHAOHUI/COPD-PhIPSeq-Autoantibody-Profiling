@@ -1,0 +1,11 @@
+train,test,model,n_feat,AUC,CI,genes
+plate 1,plate 2,"peptides (11 peptides, smallest Wilcoxon p in training plate)",11,0.787,0.647-0.909,ANKHD1; CDC73; CLPB; NEK4; QTRT1; RIN3; STMN4
+plate 1,plate 2,32 clinical indices,32,0.958,0.901-0.994,
+plate 1,plate 2,clinical + 11 peptides,43,0.942,0.851-0.998,
+plate 1,plate 2,"age, sex, smoking only",3,1.0,1.000-1.000,
+plate 1,plate 2,peptides (peptides with FDR<0.05 in training plate),2,0.789,0.650-0.911,
+plate 2,plate 1,"peptides (11 peptides, smallest Wilcoxon p in training plate)",11,0.742,0.595-0.875,B3GAT3; DGKI; GAREM2; GARIN4; NP_001357208.1; NSD1; ONECUT3; QTRT1; RGS6
+plate 2,plate 1,32 clinical indices,32,0.979,0.935-1.000,
+plate 2,plate 1,clinical + 11 peptides,43,0.968,0.899-1.000,
+plate 2,plate 1,"age, sex, smoking only",3,1.0,1.000-1.000,
+plate 2,plate 1,peptides (peptides with FDR<0.05 in training plate),2,0.799,0.683-0.911,

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it using the metadata below."
+title: "Analysis code for: Epitope-resolved serum autoantibody profiling by PhIP-Seq in hospitalised patients with COPD and younger controls"
+abstract: >-
+  Analysis code for a cross-sectional PhIP-Seq study of serum autoantibody reactivity in
+  50 hospitalised patients with chronic obstructive pulmonary disease and 50
+  health-examination controls. Individual-level data are not distributed.
+type: software
+authors:
+  - family-names: Man
+    given-names: Zhaohui
+version: 2.0.0
+date-released: "2026-12-30"
+license: MIT
+repository-code: "https://github.com/MANZHAOHUI/COPD-PhIPSeq-Autoantibody-Profiling"
+keywords:
+  - PhIP-Seq
+  - autoantibody
+  - chronic obstructive pulmonary disease
+  - epitope mapping
+  - multiple testing correction
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25077325
+    description: "Archived version 1.0.0 of this code."
+# After the v2.0.0 release is archived, add the concept DOI (the "Cite all versions" DOI
+# shown on the Zenodo record) as a top-level `doi:` field, and add the v2.0.0 version DOI
+# to `identifiers` above.

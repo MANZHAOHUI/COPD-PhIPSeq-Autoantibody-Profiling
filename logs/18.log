@@ -1,7 +1,53 @@
 written: results_revision/S10e_model_inputs.csv  ( 4 rows )
 written: results_revision/S11a_depth.csv  ( 5 rows )
 total 353.42 M reads; mean 3.53 M; range 0.77-5.98 M; COPD vs HC Wilcoxon p = 0.76; plate 1 vs plate 2 Wilcoxon p = 0.013
-written: results_revision/S11b_overlap.csv  ( 6 rows )
+written: results_revision/S11b_overlap.csv  ( 8 rows )
+ Peptide_A         Gene_A Peptide_B  Gene_B
+   #633436 NP_001357208.1   #151683    RGS6
+   #633436 NP_001357208.1   #151682    RGS6
+   #151682           RGS6   #151683    RGS6
+   #476496          QTRT1   #476500   QTRT1
+   #490659          STMN4   #645334   STMN4
+   #490659          STMN4   #490662   STMN4
+   #645334          STMN4   #490662   STMN4
+   #541310        MARCHF4   #340135 MARCHF9
+ Longest_shared_contiguous_sequence_aa
+                                    25
+                                    32
+                                    49
+                                    28
+                                    48
+                                    27
+                                    28
+                                     6
+ Identical_residues_in_best_ungapped_16_residue_window
+                                                    16
+                                                    16
+                                                    16
+                                                    16
+                                                    16
+                                                    16
+                                                    16
+                                                    14
+ Samples_positive_for_both Samples_positive_for_A_only
+                        20                           6
+                        21                           5
+                        20                           8
+                        36                           1
+                        50                           8
+                        44                          14
+                        45                           9
+                        22                          30
+ Samples_positive_for_B_only Spearman_rho_of_log2_EF
+                           3                    0.84
+                           7                    0.80
+                           3                    0.81
+                          15                    0.87
+                           4                    0.91
+                           2                    0.89
+                           1                    0.91
+                           0                    0.70
+pairs among the 17 peptides of Table 1 and the panel with >= 12 of 16 identical aligned residues: 8; not listed in Table S11b: 
 written: results_revision/S11c_GO_7_genes.csv  ( 235 rows )
 written: results_revision/S11d_KEGG_7_genes.csv  ( 8 rows )
 GO-BP terms with adjusted p < 0.05: 116 ; supported by one gene: 97 ; by two genes: 19 ( CCT5/CBLB 1, NOA1/WNK1 1, WNK1/CBLB 16, WNK1/CCT5 1 )

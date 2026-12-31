@@ -1,0 +1,5 @@
+Analysis,Background,Background_genes_annotated,Input_genes_annotated,Terms_tested,Terms_with_p_adj_below_0.05,Smallest_p_adj,Largest_p_adj_of_the_terms_reported
+"GO-BP","Genes of all library peptides (analysis reported in the manuscript)",17035,6,295,116,0.0352,NA
+"GO-BP","Genes of the peptides retained in the severity analysis",1899,6,380,0,0.111,NA
+"KEGG","Genes of the peptides retained in the severity analysis (background of the analysis reported in the manuscript; current KEGG annotation)",831,2,8,0,0.0535,0.0756
+"KEGG","Genes of all library peptides (current KEGG annotation)",8453,2,8,7,0.0378,0.0578

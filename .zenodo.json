@@ -1,5 +1,5 @@
 {
-    "title": "Analysis code for: Proteome-wide autoantibody profiling by PhIP-Seq in chronic obstructive pulmonary disease",
+    "title": "Analysis code for: Epitope-resolved serum autoantibody profiling by PhIP-Seq in hospitalised patients with COPD and younger controls",
     "creators": [
         {
             "name": "Man, Zhaohui"
@@ -9,11 +9,22 @@
     "access_right": "open",
     "license": "mit",
     "language": "eng",
+    "version": "v2.0.0",
+    "description": "Analysis code for a cross-sectional PhIP-Seq study of serum autoantibody reactivity in 50 hospitalised patients with COPD and 50 health-examination controls. Version 2.0.0 adds the library-wide Fisher/Benjamini-Hochberg correction across all 646,540 peptides, the epitope-region analysis, the independent-batch (cross-plate) validation, the within-group age scans, the reconstruction of the primary-screen rule, and the characterisation of the control group from the recruiting centre's spirometry and comorbidity records. Individual-level data are not distributed; see the Data availability section of the README.",
     "keywords": [
         "PhIP-Seq",
         "autoantibody",
         "chronic obstructive pulmonary disease",
+        "epitope mapping",
+        "multiple testing correction",
         "nested cross-validation",
         "permutation test"
+    ],
+    "related_identifiers": [
+        {
+            "identifier": "10.5281/zenodo.25077325",
+            "relation": "isNewVersionOf",
+            "resource_type": "software"
+        }
     ]
 }

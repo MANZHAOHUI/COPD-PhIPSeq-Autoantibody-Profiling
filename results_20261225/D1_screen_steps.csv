@@ -1,0 +1,8 @@
+Step,Peptides
+Library peptides,646540
+Positive in more COPD than HC,62406
+Grade I (p<=0.01 and FC>=1.5),87
+Grade II (0.01<p<=0.05 and FC>=1.5),751
+Grade III (p>0.05 and positivity-rate difference >5 points),3621
+Listed in the primary-screen table,4459
+Analysis set: positive in >=10% of one group,5592

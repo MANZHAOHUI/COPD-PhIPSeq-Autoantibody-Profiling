@@ -1,7 +1,9 @@
-"Peptide_A","Gene_A","Peptide_B","Gene_B","Longest_shared_contiguous_sequence_aa"
-"#633436","NP_001357208.1","#151683","RGS6",25
-"#633436","NP_001357208.1","#151682","RGS6",32
-"#151682","RGS6","#151683","RGS6",49
-"#476496","QTRT1","#476500","QTRT1",28
-"#490659","STMN4","#645334","STMN4",48
-"#490659","STMN4","#490662","STMN4",27
+"Peptide_A","Gene_A","Peptide_B","Gene_B","Longest_shared_contiguous_sequence_aa","Identical_residues_in_best_ungapped_16_residue_window","Samples_positive_for_both","Samples_positive_for_A_only","Samples_positive_for_B_only","Spearman_rho_of_log2_EF"
+"#633436","NP_001357208.1","#151683","RGS6",25,16,20,6,3,0.84
+"#633436","NP_001357208.1","#151682","RGS6",32,16,21,5,7,0.8
+"#151682","RGS6","#151683","RGS6",49,16,20,8,3,0.81
+"#476496","QTRT1","#476500","QTRT1",28,16,36,1,15,0.87
+"#490659","STMN4","#645334","STMN4",48,16,50,8,4,0.91
+"#490659","STMN4","#490662","STMN4",27,16,44,14,2,0.89
+"#645334","STMN4","#490662","STMN4",28,16,45,9,1,0.91
+"#541310","MARCHF4","#340135","MARCHF9",6,14,22,30,0,0.7

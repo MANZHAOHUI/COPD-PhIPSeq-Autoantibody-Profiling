@@ -1,0 +1,9 @@
+ID,Description,Original_background_ratio,Original_p_adj,Severity_set_background_ratio,Severity_set_p_adj,Library_background_ratio,Library_p_adj,Gene
+"hsa04012","ErbB signaling pathway","12/820",0.0542,"12/831",0.0535,"84/8453",0.0378,"868"
+"hsa04120","Ubiquitin mediated proteolysis","12/820",0.0542,"12/831",0.0535,"141/8453",0.0378,"868"
+"hsa04144","Endocytosis","32/820",0.0766,"32/831",0.0756,"248/8453",0.0578,"868"
+"hsa04625","C-type lectin receptor signaling pathway","17/820",0.0547,"17/831",0.054,"102/8453",0.0378,"868"
+"hsa04660","T cell receptor signaling pathway","14/820",0.0542,"14/831",0.0535,"120/8453",0.0378,"868"
+"hsa04910","Insulin signaling pathway","13/820",0.0542,"13/831",0.0535,"137/8453",0.0378,"868"
+"hsa04928","Parathyroid hormone synthesis, secretion and action","20/820",0.0551,"20/831",0.0544,"115/8453",0.0378,"65125"
+"hsa05162","Measles","12/820",0.0542,"12/831",0.0535,"133/8453",0.0378,"868"

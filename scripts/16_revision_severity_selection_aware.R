@@ -6,8 +6,9 @@
 #   S10b the seven consensus peptides: HC versus COPD and within-COPD tests reported separately
 #   S10c selection-aware permutation: the Kruskal-Wallis screen over all peptides that vary within
 #        COPD is repeated in each of 5,000 permutations of the severity labels
+#   S10g the four clinical indices with and without two patients with implausible haematology records
 # Inputs: results/jonckheere_trend.csv, quadratic_patterns.csv, permutation_test.csv (original pipeline),
-#         results_revision/differential_results_revision.csv
+#         results_revision/differential_results_revision.csv, data/derived/clinical32.csv
 # =============================================================================
 suppressMessages({library(data.table); library(clinfun)})
 source(file.path("scripts", "00_revision_common.R"))
@@ -23,11 +24,38 @@ fc <- cbind(jt, qd[, .(b1, p1, b2, p2, R2)], pt[, .(perm_p_jt, perm_p_quad, perm
 inv <- fc$p2 < 0.05 & fc$b2 < 0                                         # categories as defined in Methods 2.8
 fc[, Confidence := fifelse(inv & perm_p_quad_bonf < 0.05, "High_InvertedU", fifelse(inv & perm_p_quad < 0.10, "Medium_InvertedU",
                    fifelse(JT_p_bonf < 0.05 & perm_p_jt_bonf < 0.05, "High_Monotone", fifelse(JT_p < 0.05 & perm_p_jt < 0.10, "Medium_Monotone", "Low"))))]
-S10a <- fc[, .(Feature, Type, Linear_coefficient_b1 = signif(b1, 3), p_b1 = signif(p1, 2), Quadratic_coefficient_b2 = signif(b2, 3), p_b2 = signif(p2, 2),
-  BH_adjusted_p_b2 = signif(p.adjust(p2, "BH"), 2), Bonferroni_p_b2 = signif(pmin(1, p2 * .N), 2), Vertex_location_on_severity_scale = round(-b1 / (2 * b2), 2),
-  R2 = round(R2, 3), JT_p = signif(JT_p, 2), JT_p_Bonferroni = signif(JT_p_bonf, 2), Permutation_p_JT = perm_p_jt, Permutation_p_quadratic = perm_p_quad,
-  Permutation_p_quadratic_Bonferroni = perm_p_quad_bonf, Confidence_category = Confidence)]
+# The original script fitted y = b0 + b1*(s - m) + b2*(s - m)^2 with s = 0 (HC), 1 (Mild), 2 (Moderate), 3 (Severe) and
+# m = mean(s) over the 100 participants. For the four clinical indices its input table held the 50 patients only
+# (missing values replaced by the patient median), so those models and trend tests cover the three severity groups.
+# Both statements are verified here by refitting.
+g4 <- factor(d$Severity, c("HC", "Mild", "Moderate", "Severe")); s4 <- as.integer(g4) - 1; m_s <- mean(s4)
+C32 <- load_clinical32(d)
+quad <- function(y, s) { ok <- !is.na(y); sc <- s[ok] - m_s; cf <- summary(lm(y[ok] ~ sc + I(sc^2)))$coefficients; c(b1 = cf[2, 1], b2 = cf[3, 1], p2 = cf[3, 4]) }
+jt2 <- function(y, g) min(2 * min(suppressWarnings(jonckheere.test(y, g, alternative = "increasing")$p.value), suppressWarnings(jonckheere.test(y, g, alternative = "decreasing")$p.value)), 1)
+imp <- function(y) { y[is.na(y)] <- median(y, na.rm = TRUE); y }
+i7q <- match(CONSENSUS7, pid); stopifnot(!anyNA(i7q))
+for (k in 1:7) stopifnot(max(abs(quad(L[i7q[k], ], s4) - unlist(fc[k, .(b1, b2, p2)]))) < 1e-8)
+CLIN4 <- c("HCT", "TBil", "TG", "TC"); stopifnot(identical(fc$Feature[8:11], CLIN4))
+for (v in CLIN4) { y <- imp(C32[co, v]); stopifnot(max(abs(quad(y, s4[co]) - unlist(fc[Feature == v, .(b1, b2, p2)]))) < 1e-8, abs(jt2(y, as.integer(sev)) - fc[Feature == v, JT_p]) < 1e-8) }
+cat(sprintf("mean severity score m = %.2f; quadratic coefficients of the original output reproduced: peptides on all 100 participants, clinical indices on the 50 patients\n", m_s))
+pfmt <- function(p, mult = 1) ifelse(p == 0, paste("<", signif(mult * 0.001, 2)), as.character(p))    # 1,000 permutations in the original script
+S10a <- fc[, .(Feature, Type, Participants_in_model = ifelse(Type == "Peptide", "HC, Mild, Moderate, Severe (n = 100)", "Mild, Moderate, Severe (n = 50)"),
+  Linear_coefficient_b1 = signif(b1, 3), p_b1 = signif(p1, 2), Quadratic_coefficient_b2 = signif(b2, 3), p_b2 = signif(p2, 2),
+  BH_adjusted_p_b2 = signif(p.adjust(p2, "BH"), 2), Bonferroni_p_b2 = signif(pmin(1, p2 * .N), 2), Vertex_location_on_severity_scale = round(m_s - b1 / (2 * b2), 2),
+  R2 = round(R2, 3), JT_p = signif(JT_p, 2), JT_p_Bonferroni = signif(JT_p_bonf, 2), Permutation_p_JT = pfmt(perm_p_jt), Permutation_p_quadratic = pfmt(perm_p_quad),
+  Permutation_p_quadratic_Bonferroni = pfmt(perm_p_quad_bonf, .N), Confidence_category = Confidence)]
 write_table(S10a, "S10a_quadratic")
+print(S10a[, .(Feature, Participants_in_model, Vertex_location_on_severity_scale, Permutation_p_quadratic, Permutation_p_quadratic_Bonferroni)])
+
+## ---- S10g: clinical indices with and without two patients with implausible haematology records ----
+# Participant 61: haematocrit 10.5% with MCHC 1400 g/L; participant 62: haemoglobin 230 g/L and total bilirubin 79.7 umol/L (both in the Moderate group).
+EXCL <- c("61", "62"); stopifnot(all(EXCL %in% d$SampleID[co]), all(d$Severity[d$SampleID %in% EXCL] == "Moderate"))
+row10g <- function(v, keep, label) { y <- imp(C32[co & keep, v]); g <- sev[keep[co]]; q <- quad(y, as.integer(g))
+  data.frame(Clinical_index = v, Patients = label, n = length(y), Mean_Mild = round(mean(y[g == "Mild"]), 2), Mean_Moderate = round(mean(y[g == "Moderate"]), 2), Mean_Severe = round(mean(y[g == "Severe"]), 2),
+             Quadratic_coefficient_b2 = signif(q[["b2"]], 3), p_b2 = signif(q[["p2"]], 2), JT_p = signif(jt2(y, as.integer(g)), 2), Kruskal_Wallis_p = signif(kruskal.test(y ~ g)$p.value, 2)) }
+S10g <- do.call(rbind, lapply(CLIN4, function(v) rbind(row10g(v, rep(TRUE, 100), "All patients"), row10g(v, !d$SampleID %in% EXCL, "Excluding participants 61 and 62"))))
+stopifnot(all(abs(S10g$Quadratic_coefficient_b2[S10g$Patients == "All patients"] - signif(fc[Feature %in% CLIN4, b2], 3)) < 1e-12))
+write_table(S10g, "S10g_clinical_sensitivity"); print(S10g, row.names = FALSE)
 
 ## ---- S10c: selection-aware permutation (fast Kruskal-Wallis on pre-ranked data) --
 Lc <- L[, co]; ok <- apply(Lc, 1, sd) > 0; Lc <- Lc[ok, ]; N <- ncol(Lc)

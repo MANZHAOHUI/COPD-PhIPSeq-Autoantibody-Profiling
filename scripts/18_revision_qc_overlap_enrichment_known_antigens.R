@@ -38,11 +38,32 @@ lcs <- function(a, b) {
   for (i in seq_along(A)) for (j in seq_along(Bv)) if (A[i] == Bv[j]) { M[i + 1, j + 1] <- M[i, j] + 1L; if (M[i + 1, j + 1] > best) best <- M[i + 1, j + 1] }
   best
 }
-prs <- list(c("#633436", "#151683"), c("#633436", "#151682"), c("#151682", "#151683"), c("#476496", "#476500"), c("#490659", "#645334"), c("#490659", "#490662"))
+# best ungapped alignment: largest number of identical residues in any window of w aligned positions (tolerates substitutions)
+win <- function(a, b, w = 16L) {
+  A <- strsplit(a, "")[[1]]; Bv <- strsplit(b, "")[[1]]; best <- 0L
+  for (off in seq(-(length(Bv) - w), length(A) - w)) {
+    i0 <- max(off, 0L); j0 <- max(-off, 0L); n <- min(length(A) - i0, length(Bv) - j0); if (n < w) next
+    cs <- c(0L, cumsum(A[i0 + seq_len(n)] == Bv[j0 + seq_len(n)])); best <- max(best, cs[(w + 1):(n + 1)] - cs[1:(n - w + 1)])
+  }
+  best
+}
+prs <- list(c("#633436", "#151683"), c("#633436", "#151682"), c("#151682", "#151683"), c("#476496", "#476500"), c("#490659", "#645334"), c("#490659", "#490662"), c("#645334", "#490662"), c("#541310", "#340135"))
+sup <- load_ef_superset(d); posm <- sup$B[match(unique(unlist(prs)), sup$pid), ] == 1; rownames(posm) <- unique(unlist(prs)); stopifnot(!anyNA(posm))
+sq <- function(id) efs[Peptide_ID == id, Peptide]
 S11b <- data.frame(Peptide_A = sapply(prs, `[`, 1), Gene_A = sapply(prs, function(x) efs[Peptide_ID == x[1], GeneName]),
                    Peptide_B = sapply(prs, `[`, 2), Gene_B = sapply(prs, function(x) efs[Peptide_ID == x[2], GeneName]),
-                   Longest_shared_contiguous_sequence_aa = sapply(prs, function(x) lcs(efs[Peptide_ID == x[1], Peptide], efs[Peptide_ID == x[2], Peptide])))
-write_table(S11b, "S11b_overlap")
+                   Longest_shared_contiguous_sequence_aa = sapply(prs, function(x) lcs(sq(x[1]), sq(x[2]))),
+                   Identical_residues_in_best_ungapped_16_residue_window = sapply(prs, function(x) win(sq(x[1]), sq(x[2]))),
+                   Samples_positive_for_both = sapply(prs, function(x) sum(posm[x[1], ] & posm[x[2], ])),
+                   Samples_positive_for_A_only = sapply(prs, function(x) sum(posm[x[1], ] & !posm[x[2], ])),
+                   Samples_positive_for_B_only = sapply(prs, function(x) sum(!posm[x[1], ] & posm[x[2], ])),
+                   Spearman_rho_of_log2_EF = round(sapply(prs, function(x) cor(sup$L[match(x[1], sup$pid), ], sup$L[match(x[2], sup$pid), ], method = "spearman")), 2))
+write_table(S11b, "S11b_overlap"); print(S11b, row.names = FALSE)
+# systematic check of all pairs among the peptides of Table 1 and of the 11-peptide panel
+ids <- unique(c(TABLE1_16, PANEL11)); cmb <- t(combn(ids, 2)); wv <- apply(cmb, 1, function(x) win(sq(x[1]), sq(x[2])))
+hit <- cmb[wv >= 12, , drop = FALSE]; listed <- sapply(prs, function(x) paste(sort(x), collapse = " "))
+cat(sprintf("pairs among the %d peptides of Table 1 and the panel with >= 12 of 16 identical aligned residues: %d; not listed in Table S11b: %s\n", length(ids), nrow(hit),
+            paste(setdiff(apply(hit, 1, function(x) paste(sort(x), collapse = " ")), listed), collapse = "; ")))
 
 ## ---- S11c / S11d: enrichment of the seven consensus genes -----------------------
 go <- fread(need_file(file.path(DIR_ORIG, "GO_BP_set1_consensus7.csv"))); kg <- fread(need_file(file.path(DIR_ORIG, "KEGG_set1_consensus7.csv")))

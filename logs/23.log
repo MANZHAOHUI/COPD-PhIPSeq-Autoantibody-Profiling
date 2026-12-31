@@ -1,0 +1,9 @@
+image size: 2331 x 3454 pixels
+blank horizontal bands (first row, last row): [(1340, 1359), (1402, 1412), (1657, 1667), (2100, 2115), (2132, 2142), (2634, 2674), (2713, 2722), (2739, 2748), (3228, 3237), (3250, 3453)]
+cut between panel d and panels e, f at row 2654; lower crop ends at row 3270
+letter a.: left 2, top 16, width 35, height 28
+letter b.: left 1474, top 7, width 35, height 37
+letter e.: left 1, top 2685, width 36, height 28
+letter f.: left 1101, top 2675, width 23, height 37
+Figure 1: 2331 x 2654 pixels, identical to rows 0-2653 of the original
+Supplementary Figure 2: 2331 x 616 pixels, identical to rows 2654-3269 of the original except 839 pixels at the two panel letters
